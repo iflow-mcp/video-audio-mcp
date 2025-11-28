@@ -1,5 +1,9 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
 [project]
-name = "video-edit-mcp"
+name = "iflow-mcp_video-audio-mcp"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -10,3 +14,9 @@ dependencies = [
     "pillow>=11.2.1",
     "pytest>=8.3.5",
 ]
+
+[project.scripts]
+video-audio-mcp = "server:mcp.run"
+
+[tool.setuptools]
+py-modules = ["server"]
